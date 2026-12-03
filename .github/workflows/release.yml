@@ -4,6 +4,8 @@ name: release
 # (APP_RELEASE/APP_BUILD in firmware/src/include/version_cfg.h), e.g. v1.0.3 <-> V1.0.03.
 # Users point z2m at .../releases/latest/download/z2m_ota_index.json, so publishing a release is
 # all it takes for converted devices to be offered the update.
+# Note for forks: GitHub disables inherited workflows on fork; pushing any change to this file
+# re-enables them.
 on:
   push:
     tags:
